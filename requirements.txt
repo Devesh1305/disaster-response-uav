@@ -1,0 +1,5 @@
+opencv-python>=4.8
+ultralytics>=8.3
+pymavlink>=2.4
+numpy>=1.24
+pytest>=7
